@@ -26,7 +26,7 @@
   <img src="assets/premium_logo.png" width="180" align="right" />
   <h2>⚡ SYSTEM OVERRIDE: ONLINE</h2>
   
-  I'm a **Senior Systems Architect** & **Machine Intelligence Engineer** specializing in **Autonomous Agent Ecosystems**, **Zero-Knowledge Architecture**, and **High-Frequency Distributed Systems**. I don't just write code; I design unbreakable digital organisms that optimize, adapt, and scale autonomously.
+  I'm a **Senior Systems Architect** & **Machine Intelligence Engineer** specializ in **Autonomous Agent Ecosystems**, **Zero-Knowledge Architecture**, and **High-Frequency Distributed Systems**. I don't just write code; I design unbreakable digital organisms that optimize, adapt, and scale autonomously.
   
   - 🧠 **Cognitive Focus**: Deep Q-Networks (DQN) & Vision-Languagss Models (VLM) for autonomous web traversal.
   - 🚀 **Flagship Protocol**: [META](https://github.com/nishant020208/META) — High-fidelity browser intelligence with sub-millisecond reasoning.
